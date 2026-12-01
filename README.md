@@ -41,4 +41,4 @@ Zoho One – Enterprise Business Process Integration & Workflow Automation
 - 🦠 **[Encrypted Malware Traffic Classifier](https://github.com/suryaprakash737)** — Intrusion detection API (Python, scikit-learn, FastAPI, Docker) training Random Forest models on 2.83M network flows across 15 classes, reducing model storage from 1.6GB to 33MB. [Live Demo](https://encrypted-malware-traffic-classifier.onrender.com/docs)
 - 🎣 **PhishGuard – AI Email Security Coach** — AI-powered phishing email analyzer (Python, FastAPI, GPT-4o-mini) generating structured risk assessments and MITRE ATT&CK mappings. [Live Demo](https://phishguard-s3dt.onrender.com/)
 
-🌐 [Portfolio](https://suryaprakashuppalapati-portfolio.vercel.app/) · 📫 suryaprakashu3@gmail.com · 571-269-9148 · [LinkedIn](https://www.linkedin.com/in/suryaprakashuppalapati) · [GitHub](https://github.com/suryaprakash737)
+🌐 [Portfolio](https://suryaprakashuppalapati-portfolio.vercel.app/) · 📫 suryaprakashu3@gmail.com · [LinkedIn](https://www.linkedin.com/in/suryaprakashuppalapati) · [GitHub](https://github.com/suryaprakash737)
